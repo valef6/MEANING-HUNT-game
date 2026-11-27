@@ -1,6 +1,6 @@
 ### Meaning Hunt - Game
 
-Detailed Description of the Problem (Context):
+### Detailed Description of the Problem (Context):
 Many students forget programming terms like int, str, list or loop because they only read them, they don't practice them.
 This makes it hard to understand code, to answer exams and to write programs.
 We need a fun and simple way to practice vocabulary and remember the terms.
