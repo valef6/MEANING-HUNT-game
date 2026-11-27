@@ -41,31 +41,14 @@ The vocabulary is saved in a file so the player can add new terms, in this way t
 
 We suppose the user already has Python installed on the HP computer.
 
-### Step 1: Open the Terminal
-1. Open the folder MEANING-HUNT game on the HP computer
-2. Click on the address bar at the top of the folder
-3. Write cmd and press Enter
-4. The Terminal will open (the black window that appears) already in the correct folder
+1. Download the Python file Meaning Hunt game.py from GitHub.
+2. Open the terminal (Command Prompt or PowerShell) and navigate to the folder where the Python file is saved using the cd command.
+3. Install Matplotlib using the following command:
+   python -m pip install matplotlib
+4. Run the program using the following command:
+   python Meaning Hunt game.py
+5. Select an option from the menu to start playing.
 
-### Step 2: Run the game
-In the Terminal, write:
-python meaning_hunt.py
-
-### Step 3: Play
-The menu will appear in the Terminal:
-1. Play game
-2. See vocabulary matrix
-3. Add new term
-4. How to play - Points system
-5. See saved results
-6. See progress graph
-7. Exit
-
-Write the number of the option and press Enter.
-
-When you play, the program will create 2 files automatically:
-- vocabulary.txt - to save the vocabulary
-- results.txt - to save your results
 
 ### Technical Dependencies
 - Python 3 - programming language used to run the game
