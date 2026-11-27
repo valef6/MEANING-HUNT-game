@@ -1,49 +1,78 @@
-Topic: Game
+### Meaning Hunt - Game
 
-Name: "MEANING HUNT"
+Detailed Description of the Problem (Context):
+Many students forget programming terms like int, str, list or loop because they only read them, they don't practice them.
+This makes it hard to understand code, to answer exams and to write programs.
+We need a fun and simple way to practice vocabulary and remember the terms.
 
-I´ve noticed that in programming fundamentals there is a lot of vocabulary, concepts and signs like input, int, string, float, print, //, %, *, that can be really easy to forget about, because of this many students make mistakes on exams. Sometimes we as students understand the logic of the problem but we forget about the words or symbols that we have to use. That´s why my target users are students from first semester that are in programming fundamentals.
+### Description of the Solution:
+I created Meaning Hunt - Game in Python, which is basically a vocabulary game.
+The game shows a definition and the player has to guess the correct term. The player can ask for a free hint, earn points, see a streak bonus, save results, and see a progress graph.
+The vocabulary is saved in a file so the player can add new terms, in this way the player can also put terms that are useful for him to study and learn.
 
-My idea is to create a game called "MEANING HUNT", the idea is that the program shows the definition of a word or sign, and the player has to guess the correct term. I think this is interesting because it transforms studying into an active game. Instead of just reading notes. It makes learning more fun and helps to memorize the vocabulary and signs, also, I think that the score would keep the students engaged while they are learning, which is important because programming can be boring when you don´t understand it at the beginning.
 
-ALGORITHM
+### What are the features?
+- Menu with 7 options: play game, see vocabulary matrix, add new term, how to play, see saved results, see progress graph, Exit.
+- Random questions: every game is different
+- Free hint: it doesn´t affect the points
+- Points system: 10 base points + streak bonus (streak ** 2)
+- Streak system: if you answer wrong, your streak goes back to 0
+- Files: vocabulary is saved in vocabulary.txt and results are saved in results.txt
+- Error handling: if a file does not exist, the program creates it
+- Progress graph: bar chart with points per game using matplotlib
+- Input validation: if the user writes a wrong number or an empty answer, the program does not crash
+- Final statistics: percent, average points per round, remainder and accuracy
 
-INPUT
+### How to Use It?
+- Option 1 - Play game: Choose how many rounds you want to play, read the definition, ask for a free hint if you want, and answer the term.
+- Option 2 - See vocabulary matrix: See all terms, definitions and hints.
+- Option 3 - Add new term: Write term, definition and hint. It saves automatically in vocabulary.txt.
+- Option 4 - How to play: See instructions and points system.
+- Option 5 - See saved results: See all past games saved in results.txt.
+- Option 6 - See progress graph: See a bar chart with your points per game.
+- Option 7 - Exit: Close the game.
 
--Player´s name
+### Points examples:
+- 1st correct in a row = 10 + 1 = 11 points
+- 2nd correct in a row = 10 + 4 = 14 points
+- 3rd correct in a row = 10 + 9 = 19 points
 
--Player´s answer
+### How Does the User Execute It? (On Terminal - HP / Windows)
 
-PROCESS
+We suppose the user already has Python installed on the HP computer.
 
--Start
+### Step 1: Open the Terminal
+1. Open the folder MEANING-HUNT game on the HP computer
+2. Click on the address bar at the top of the folder
+3. Write cmd and press Enter
+4. The Terminal will open (the black window that appears) already in the correct folder
 
--Create a list and matrix with terms and their definitions
+### Step 2: Run the game
+In the Terminal, write:
+python meaning_hunt.py
 
--Set score=0 and Total=0
+### Step 3: Play
+The menu will appear in the Terminal:
+1. Play game
+2. See vocabulary matrix
+3. Add new term
+4. How to play - Points system
+5. See saved results
+6. See progress graph
+7. Exit
 
--Pick a random definition from the matrix
+Write the number of the option and press Enter.
 
--Show the definition to the player
+When you play, the program will create 2 files automatically:
+- vocabulary.txt - to save the vocabulary
+- results.txt - to save your results
 
--Ask the player "What is the correct term?"
+### Technical Dependencies
+- Python 3 - programming language used to run the game
+- random - standard library to choose random questions
+- matplotlib.pyplot - library to draw the progress graph
 
--Compare the player´s answer with the correct term
+### Files Created by the Program
+- vocabulary.txt - file to save vocabulary
+- results.txt - file to save game results
 
--If the answer of the player is correct, score +1
-
--If the answer of the player is incorrect, show the correct answer
-
--Ask if the player wants to play again.
-
--If yes, go back to the step of picking a random definition from the matrix
-
--If no, finish the game
-
-OUTPUT
-
--Show correct or wrong to the player
-
--Show final score
-
--Finish the game
